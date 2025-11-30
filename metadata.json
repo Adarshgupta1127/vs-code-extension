@@ -1,0 +1,5 @@
+{
+  "name": "CodeIntel AI Agent",
+  "description": "An Agentic-AI powered code intelligence dashboard simulating a VS Code extension workflow. Features semantic search, code navigation, and efficiency metrics powered by Gemini.",
+  "requestFramePermissions": []
+}
